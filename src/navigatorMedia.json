@@ -1,0 +1,13 @@
+{
+  "file": "walkthrough-v1.mp4",
+  "duration": 25.0,
+  "times": {
+    "explore": 0.0,
+    "place": 3.083,
+    "preferences": 7.167,
+    "itinerary": 10.792,
+    "route": 14.417,
+    "path": 19.625,
+    "camera": 22.583
+  }
+}

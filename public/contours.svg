@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <path id="contour" d="M-330 -202C-132 -410 124 -158 245 -204S478 -87 324 82 122 130 26 272 -156 376 -192 126 -502 2 -330 -202Z"/>
+    <g id="range" stroke="#598dc3" opacity=".42">
+      <use href="#contour" transform="scale(0.160) rotate(0)" stroke-width="1.6"/>
+      <use href="#contour" transform="scale(0.214) rotate(2)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(0.268) rotate(4)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(0.322) rotate(6)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(0.376) rotate(8)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(0.430) rotate(10)" stroke-width="1.6"/>
+      <use href="#contour" transform="scale(0.484) rotate(12)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(0.538) rotate(14)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(0.592) rotate(16)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(0.646) rotate(18)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(0.700) rotate(20)" stroke-width="1.6"/>
+      <use href="#contour" transform="scale(0.754) rotate(22)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(0.808) rotate(24)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(0.862) rotate(26)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(0.916) rotate(28)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(0.970) rotate(30)" stroke-width="1.6"/>
+      <use href="#contour" transform="scale(1.024) rotate(32)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(1.078) rotate(34)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(1.132) rotate(36)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(1.186) rotate(38)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(1.240) rotate(40)" stroke-width="1.6"/>
+      <use href="#contour" transform="scale(1.294) rotate(42)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(1.348) rotate(44)" stroke-width="0.7"/>
+      <use href="#contour" transform="scale(1.402) rotate(46)" stroke-width="0.7"/>
+    </g>
+  </defs>
+  <use href="#range" transform="translate(105 647) rotate(38) scale(1.3)"/>
+  <use href="#range" transform="translate(1085 80) rotate(77) scale(1.4)"/>
+  <path d="M200 850 Q380 440 560 534 T850 407 Q900 160 1280 260" stroke="#124ae2" stroke-width="2.5" stroke-dasharray="6 9" opacity=".56"/>
+  <circle cx="560" cy="534" r="6" fill="#124ae2"/>
+</svg>

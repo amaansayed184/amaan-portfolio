@@ -1,0 +1,50 @@
+{
+  "name": "amaan-portfolio",
+  "version": "3.0.0",
+  "description": "Amaan Sayed’s interactive 3D portfolio built with React, TypeScript, Three.js and GSAP.",
+  "scripts": {
+    "test": "node qa/cover.mjs && node qa/test.mjs && node qa/audit.mjs && node qa/scrub.mjs",
+    "test:approved": "node qa/navigator.mjs && node qa/approved.mjs && node qa/witty.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node generate.mjs",
+    "preview": "vite preview --port 4175"
+  },
+  "keywords": [
+    "portfolio",
+    "react",
+    "typescript",
+    "three.js",
+    "react-three-fiber",
+    "gsap",
+    "vite"
+  ],
+  "author": "Amaan Sayed",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@react-three/fiber": "^9.8.2",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.30",
+    "playwright-core": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-icons": "^5.7.0",
+    "sharp": "^0.35.6",
+    "three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3"
+  },
+  "private": true,
+  "homepage": "https://amaansayed.vercel.app/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amaansayed184/amaan-portfolio.git"
+  }
+}

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# Serve the original bytes for the site's static files.
+public/** -text
+*.png binary
+*.webp binary
+*.glb binary
+*.pdf binary
+*.mp4 binary

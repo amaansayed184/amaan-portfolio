@@ -1,0 +1,62 @@
+{
+  "desktop": {
+    "file": "desktop-v1.mp4",
+    "seconds": 24.067,
+    "chapters": [
+      {
+        "title": "Storefront",
+        "at": 0.0
+      },
+      {
+        "title": "Shop by theme",
+        "at": 4.3
+      },
+      {
+        "title": "Eid collection",
+        "at": 7.933
+      },
+      {
+        "title": "Personalisation",
+        "at": 12.167
+      },
+      {
+        "title": "Wishlist",
+        "at": 15.767
+      },
+      {
+        "title": "Cart & savings",
+        "at": 19.233
+      }
+    ]
+  },
+  "mobile": {
+    "file": "mobile-v1.mp4",
+    "seconds": 24.367,
+    "chapters": [
+      {
+        "title": "Christmas",
+        "at": 0.0
+      },
+      {
+        "title": "Festival grid",
+        "at": 4.967
+      },
+      {
+        "title": "Eid collection",
+        "at": 7.4
+      },
+      {
+        "title": "Sleep suits",
+        "at": 12.133
+      },
+      {
+        "title": "Personalisation",
+        "at": 14.2
+      },
+      {
+        "title": "Cart & savings",
+        "at": 18.833
+      }
+    ]
+  }
+}
